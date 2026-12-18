@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token cost meter",
+    "description": "Adds one pill below the message composer showing this session's cumulative billed tokens in millions, the RMB amount accumulated from per-request locked rates, and your DeepSeek account balance. Tokens come from the durable token-usage projection and update live; the Host prices each request once using its model, its peak/off-peak period and the official rate snapshot in effect when it was recorded, then freezes that amount. Later price-table refreshes never reprice history; peak, off-peak and different price-version groups accumulate into the session total, which is persisted in the plugin's .data directory across restarts. Retries replace earlier samples; the amount refreshes every second. The balance refreshes every 60 seconds and on click. Prices come from the official DeepSeek page, re-read every 12 hours and cached, with the cached/built-in copy as fallback. No model request is made. Limits: platform billing records are not read, Chinese public holidays are not modelled, subagent sessions and background jobs are not counted, and routes without an official price show a trailing +."
+  }
+}

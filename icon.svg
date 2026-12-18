@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Token cost meter: a coin carrying a path-drawn ¥ mark (no text). -->
+  <circle cx="18" cy="18" r="11.5" stroke="url(#tcCoin)" stroke-width="2" />
+  <path d="M12.6 11.6 18 17.8 23.4 11.6" stroke="url(#tcCoin)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18 17.8V25" stroke="url(#tcCoin)" stroke-width="2" stroke-linecap="round" />
+  <path d="M14 20.1H22" stroke="url(#tcCoin)" stroke-width="2" stroke-linecap="round" />
+  <path d="M14 23.1H22" stroke="url(#tcCoin)" stroke-width="2" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="tcCoin" x1="9" y1="9" x2="27" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FC3B4" />
+      <stop offset="1" stop-color="#3B7ED6" />
+    </linearGradient>
+  </defs>
+</svg>

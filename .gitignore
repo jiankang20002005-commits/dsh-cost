@@ -1,0 +1,3 @@
+# Runtime state: per-session token ledgers and the cached price table.
+# These are local usage records, not source files — never publish them.
+.data/
